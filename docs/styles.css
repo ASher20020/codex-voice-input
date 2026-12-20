@@ -1,0 +1,299 @@
+:root {
+  --paper: #eef1eb;
+  --panel: #f9fbf7;
+  --ink: #111a18;
+  --muted: #596762;
+  --line: #c8d1cb;
+  --teal: #087b78;
+  --signal: #e25a3d;
+  --display: "Bahnschrift", "Aptos Display", "Segoe UI", sans-serif;
+  --body: "Aptos", "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "Cascadia Code", "Consolas", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.shell {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.topbar {
+  border-bottom: 1px solid var(--line);
+  background: rgba(238, 241, 235, 0.96);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topbar-inner {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 700 14px var(--mono);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mark {
+  width: 11px;
+  height: 11px;
+  background: var(--signal);
+  box-shadow: 8px 0 0 var(--teal);
+  margin-right: 8px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+.nav .nav-button {
+  color: #fff;
+  background: var(--ink);
+  padding: 7px 13px;
+  border-radius: 6px;
+}
+
+.poster-section {
+  padding: 42px 0 24px;
+}
+
+.poster,
+.metric-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.band {
+  padding: 74px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.band-soft {
+  background: var(--panel);
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--teal);
+  font: 700 12px var(--mono);
+  letter-spacing: 0.08em;
+}
+
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-family: var(--display);
+  font-size: 46px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-family: var(--display);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.intro-grid,
+.deploy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.intro-grid > *,
+.deploy-grid > *,
+.facts-grid > * {
+  min-width: 0;
+}
+
+.intro-copy p,
+.deploy-grid p,
+.facts-grid p {
+  color: #465650;
+}
+
+.intro-copy p:last-child,
+.deploy-grid p:last-child,
+.facts-grid p:last-child {
+  margin-bottom: 0;
+}
+
+.metric-strip {
+  margin-top: 46px;
+}
+
+.links {
+  display: flex;
+  gap: 22px;
+  margin-top: 22px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.links a,
+.deploy-grid p a {
+  text-decoration-color: var(--signal);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.terminal {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 26px 24px;
+  overflow-x: auto;
+  background: var(--ink);
+  color: #e5eee9;
+  border: 1px solid #2d3e3a;
+  border-radius: 8px;
+  font: 14px/1.9 var(--mono);
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.facts-grid > div {
+  padding-top: 18px;
+  border-top: 2px solid var(--ink);
+}
+
+.footer {
+  background: var(--ink);
+  color: #9eb4ac;
+  font-size: 13px;
+  padding: 22px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer a {
+  color: #7ce3c8;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .intro-grid,
+  .deploy-grid,
+  .facts-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    width: calc(100% - 32px);
+  }
+
+  .topbar-inner {
+    min-height: 62px;
+  }
+
+  .nav {
+    gap: 14px;
+    overflow-x: auto;
+    font-size: 13px;
+  }
+
+  .nav a:not(.nav-button) {
+    display: none;
+  }
+
+  .poster-section {
+    padding-top: 20px;
+  }
+
+  .band {
+    padding: 54px 0;
+  }
+
+  h2 {
+    font-size: 32px;
+    overflow-wrap: anywhere;
+  }
+
+  .terminal {
+    padding: 18px 16px;
+    font-size: 12px;
+    white-space: pre;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

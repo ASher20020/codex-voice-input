@@ -1,0 +1,88 @@
+[
+  {
+    "id": "daily_punctuation",
+    "category": "中文标点",
+    "text": "这个方案有两个问题：第一，延迟太高；第二，标点不稳定。先修复这两个问题，再继续测试。",
+    "terms": ["延迟", "标点", "测试"]
+  },
+  {
+    "id": "software_names",
+    "category": "软件名",
+    "text": "我在 GitHub 上下载了一个 Python 项目，用 CUDA 跑 GPU 推理，最后通过 API 返回 JSON。",
+    "terms": ["GitHub", "Python", "CUDA", "GPU", "API", "JSON"]
+  },
+  {
+    "id": "codex_tools",
+    "category": "工具链",
+    "text": "请打开 Codex，检查 AutoHotkey 和 PowerShell 脚本，然后更新 Visual Studio Code 里的配置。",
+    "terms": ["Codex", "AutoHotkey", "PowerShell", "Visual Studio Code"]
+  },
+  {
+    "id": "gpu_training",
+    "category": "GPU 训练",
+    "text": "新一批 GPU 训练还没有提交，数据准备任务发现训练集存在重复地址。",
+    "terms": ["GPU", "训练集", "数据准备", "重复地址"]
+  },
+  {
+    "id": "vr_deduplication",
+    "category": "索引去重",
+    "text": "保留原索引，核查重复行是否完全一致，生成可追溯的去重训练集。",
+    "terms": ["原索引", "重复行", "可追溯", "去重训练集"]
+  },
+  {
+    "id": "mask_gating",
+    "category": "Mask 门控",
+    "text": "不要放宽阈值，也不要把 Mask 门控关闭，测试结束后输出完整报告。",
+    "terms": ["阈值", "Mask", "门控", "报告"]
+  },
+  {
+    "id": "matlab_carsim",
+    "category": "控制工程",
+    "text": "用 MATLAB 检查 Simulink 模型，然后在 CarSim 里验证 MPC 和 LQR 控制参数。",
+    "terms": ["MATLAB", "Simulink", "CarSim", "MPC", "LQR"]
+  },
+  {
+    "id": "english_heavy",
+    "category": "英文术语",
+    "text": "请检查 CUDA kernel、Python API、JSON schema 和 Docker image 的返回值。",
+    "terms": ["CUDA", "kernel", "Python", "API", "JSON", "schema", "Docker", "image"]
+  },
+  {
+    "id": "mixed_acronyms",
+    "category": "中英混合",
+    "text": "VR 索引中有重复地址，GPU 任务先暂停，Mask 门控保持开启。",
+    "terms": ["VR", "索引", "重复地址", "GPU", "Mask", "门控"]
+  },
+  {
+    "id": "long_continuity",
+    "category": "长句连续性",
+    "text": "数据检查已经发现重复记录，因此先停止训练任务；等原索引完成核查以后，再生成去重训练集并重新提交。",
+    "terms": ["重复记录", "训练任务", "原索引", "去重训练集"]
+  },
+  {
+    "id": "deepseek_context",
+    "category": "DeepSeek 语境",
+    "text": "请检查 DeepSeek 的 API 返回结果，并把 DeepSeek 的 API 账号配置迁移到 DeepSeek。",
+    "spoken_text": "请检查 DeepSeek 的 API 返回结果，并把 DBC 的 API 账号配置迁移到 DeepSeek。",
+    "terms": ["DeepSeek", "API", "账号"]
+  },
+  {
+    "id": "deepseek_vpn",
+    "category": "DeepSeek VPN",
+    "text": "刚才调用 DeepSeek 的 API 一直失败，原来是 DeepSeek 的 VPN 没有连接，请把 DeepSeek 的连接状态和超时提醒加进去。",
+    "spoken_text": "刚才调用 DBC 的 API 一直失败，原来是 DBC 的 VPN 没有连接，请把 DBC 的连接状态和超时提醒加进去。",
+    "terms": ["DeepSeek", "API", "VPN", "连接", "超时"]
+  },
+  {
+    "id": "deepseek_meta",
+    "category": "DeepSeek 元讨论",
+    "text": "这里的 DeepSeek 刚才被识别成了 DBC，讨论错误本身时保留 DBC 这个写法。",
+    "terms": ["DeepSeek", "DBC"]
+  },
+  {
+    "id": "english_brands",
+    "category": "英文产品名",
+    "text": "请对比 DeepSeek、Claude 和 Codex 在英文技术问题上的回答，并输出 JSON 结果。",
+    "terms": ["DeepSeek", "Claude", "Codex", "JSON"]
+  }
+]

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.exe
+*.wav
+*.gguf
+config.json
+pythonw_path.txt
+.env
+.env.*
+.venv/
+models/
+recordings/
+dist/

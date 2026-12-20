@@ -1,0 +1,6 @@
+{
+  "api_key": "",
+  "disable_llm": false,
+  "backend": "auto",
+  "idle_unload_seconds": 900
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Codex Voice Input: local-first Windows dictation with Handy live preview and Qwen3-ASR final recognition.">
+  <title>Codex Voice Input</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="wordmark" href="#top">
+        <span class="mark" aria-hidden="true"></span>
+        <span>VOICE / INPUT</span>
+      </a>
+      <nav class="nav" aria-label="项目链接">
+        <a href="AGENT_PROMPT.md">Agent 部署</a>
+        <a href="HARDWARE.md">硬件适配</a>
+        <a href="PRIVACY.md">隐私</a>
+        <a class="nav-button" href="https://github.com/ASher20020/codex-voice-input">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="shell poster-section" aria-label="项目海报">
+      <img class="poster" src="assets/poster.png" alt="Codex Voice Input 项目海报：Handy 实时预览，Qwen3-ASR 本地最终识别">
+    </section>
+
+    <section class="band">
+      <div class="shell intro-grid">
+        <div>
+          <p class="eyebrow">WHAT IT DOES</p>
+          <h2>实时预览和最终识别，各用合适的模型。</h2>
+        </div>
+        <div class="intro-copy">
+          <p>点一下鼠标中键开始，说完再点一下。Nemotron 负责说话时的即时预览，Qwen3-ASR 0.6B 负责最终转写，中英术语和标点再经过本地确定性修正。</p>
+          <p>模型会在录制窗口出现时提前加载，空闲 15 分钟后释放；录音、最终识别和插入默认都留在本机。</p>
+        </div>
+      </div>
+      <div class="shell metric-strip" aria-label="基准快照">
+        <img src="assets/benchmark.png" alt="14 条回归用例：CER 从 3.5% 降到 0%，术语命中从 90% 提升到 100%，热态识别平均 0.18 秒">
+      </div>
+    </section>
+
+    <section class="band band-soft">
+      <div class="shell deploy-grid">
+        <div>
+          <p class="eyebrow">QUICK DEPLOY</p>
+          <h2>留给下一次迁移的四条命令。</h2>
+          <p>模型不进 Git，脚本只从固定版本的官方链接下载到 Handy 目录。另一台电脑可以直接把 <a href="AGENT_PROMPT.md">部署提示词</a>交给 Agent。</p>
+          <div class="links">
+            <a href="https://github.com/ASher20020/codex-voice-input/blob/main/AGENTS.md">AGENTS.md</a>
+            <a href="https://github.com/ASher20020/codex-voice-input/blob/main/README.md">README</a>
+          </div>
+        </div>
+        <pre class="terminal"><code>git clone https://github.com/ASher20020/codex-voice-input.git
+cd codex-voice-input
+powershell -ExecutionPolicy Bypass -File scripts\fetch-models.ps1
+powershell -ExecutionPolicy Bypass -File scripts\install.ps1</code></pre>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="shell facts-grid">
+        <div>
+          <p class="eyebrow">HARDWARE</p>
+          <h3>独显与核显</h3>
+          <p>默认使用 0.6B Q8。独显走 Vulkan；核显共享内存也能运行，建议 16 GB RAM 并把空闲卸载调到 5 分钟。驱动不稳定时可切换 CPU 后端。</p>
+        </div>
+        <div>
+          <p class="eyebrow">PRIVACY</p>
+          <h3>默认本地</h3>
+          <p>音频不上传。可选的上下文纠错只发送风险文本，也可以完全关闭。仓库不包含个人数据库、录音、日志、密钥或模型权重。</p>
+        </div>
+        <div>
+          <p class="eyebrow">LICENSE</p>
+          <h3>MIT + 上游模型许可</h3>
+          <p>项目代码采用 MIT。Qwen3-ASR、Nemotron、Handy 和量化模型分别遵守各自上游许可证。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>Codex Voice Input</span>
+      <span>Windows · Local-first · Open source</span>
+      <a href="https://github.com/ASher20020/codex-voice-input">Source ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
